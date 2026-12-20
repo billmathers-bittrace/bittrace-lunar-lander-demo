@@ -9,6 +9,12 @@ Fly a green-vector arcade lander, watch the handwritten and Forge pilots on Wind
 
 [Build and modify the game from source](BUILD_FROM_SOURCE.md). The Rust game, handwritten pilot, Forge caller and AVR application adapter are included. The frozen Forge evaluators are obtained separately from the verified public game download.
 
+## Run it, change it, reuse the method
+
+1. **Run it.** Verify the [Windows ZIP and checksum](https://github.com/billmathers-bittrace/bittrace-lunar-lander-demo/releases/tag/lunar-lander). Fly manually, then watch the handwritten and Forge pilots on the same course.
+2. **Change one thing.** Follow [Build from source](BUILD_FROM_SOURCE.md). Start with the handwritten pilot in [`src/rule.rs`](src/rule.rs), keep the four validation seeds fixed, and compare full landings and scores. The game source can use the verified frozen pilot from the released ZIP.
+3. **Try Forge on your own task.** Use the [worked training guide](https://github.com/BitTrace-AI/forge-community/blob/main/examples/lunar-lander/BUILD_GUIDE.md) to collect inputs, fit and export a candidate, then compare full flights against a handwritten baseline. The [Rust caller](examples/forge-cli-discovery/) shows how to discover the public CLI and schemas.
+
 ## Licensing
 
 The BitTrace-authored **demo application source** in this repository is available under the [MIT License](LICENSE), including commercial reuse of that source. Third-party dependencies retain their own licenses.
