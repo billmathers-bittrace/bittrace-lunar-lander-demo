@@ -19,9 +19,9 @@ If Windows reports an unverified publisher, "Bad Image" with status `0xc0e90002`
 
 - Download the current ZIP from the official release and verify its published SHA-256 before extracting. A matching hash is an integrity check, not a trusted publisher signature.
 - Smart App Control has no individual app exception. The recommended approach is to leave protection enabled and contact BitTrace about the block. Microsoft provides a [free file-review portal](https://www.microsoft.com/en-us/wdsi/filesubmission); a review does not guarantee an approval.
-- On a personally owned, unmanaged PC, the owner can choose how to configure Smart App Control in the Windows Security app. Turning it off affects protection for **all applications**, not just this demo. Consult [Microsoft’s Smart App Control FAQ](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions) for the official setting and re-enabling limitations. Do not change organizational policy on a managed PC; contact its administrator instead.
+- On a personally owned, unmanaged PC, the owner can review the setting under **Windows Security → App & browser control → Smart App Control settings**. Turning it off affects protection for **all applications**, not just this demo. Consult [Microsoft’s Smart App Control FAQ](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions) for the official setting and re-enabling limitations. Do not change organizational policy on a managed PC; contact its administrator instead.
 
-The game does not require disabling Windows security or installing Forge. A trusted signed release is the preferred long-term solution.
+Forge PC works without a separate Forge installation. If Smart App Control blocks the unsigned release, the game cannot start until Windows trusts it or the owner independently changes that policy. A trusted signed release is the preferred long-term solution.
 
 ## Run it, change it, reuse the method
 
